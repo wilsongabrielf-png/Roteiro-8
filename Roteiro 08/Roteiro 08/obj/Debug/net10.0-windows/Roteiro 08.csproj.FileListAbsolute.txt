@@ -1,0 +1,10 @@
+C:\Users\alunolab\source\repos\Roteiro 08\Roteiro 08\obj\Debug\net10.0-windows\Roteiro_08.Form1.resources
+C:\Users\alunolab\source\repos\Roteiro 08\Roteiro 08\obj\Debug\net10.0-windows\Roteiro_08.Form2.resources
+C:\Users\alunolab\source\repos\Roteiro 08\Roteiro 08\obj\Debug\net10.0-windows\Roteiro_08.Form3.resources
+C:\Users\alunolab\source\repos\Roteiro 08\Roteiro 08\obj\Debug\net10.0-windows\Roteiro_08.Form4.resources
+C:\Users\alunolab\source\repos\Roteiro 08\Roteiro 08\obj\Debug\net10.0-windows\Roteiro_08.Form5.resources
+C:\Users\alunolab\source\repos\Roteiro 08\Roteiro 08\obj\Debug\net10.0-windows\Roteiro 08.csproj.GenerateResource.cache
+C:\Users\alunolab\source\repos\Roteiro 08\Roteiro 08\obj\Debug\net10.0-windows\Roteiro 08.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alunolab\source\repos\Roteiro 08\Roteiro 08\obj\Debug\net10.0-windows\Roteiro 08.AssemblyInfoInputs.cache
+C:\Users\alunolab\source\repos\Roteiro 08\Roteiro 08\obj\Debug\net10.0-windows\Roteiro 08.AssemblyInfo.cs
+C:\Users\alunolab\source\repos\Roteiro 08\Roteiro 08\obj\Debug\net10.0-windows\Roteiro 08.csproj.CoreCompileInputs.cache
